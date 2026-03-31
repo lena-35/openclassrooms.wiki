@@ -1,10 +1,10 @@
 | Dossier | Titre Exact du Cours | Durée | Difficulté | Explications | Outils Web |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **01_Gestion** | Réalisez un cahier des charges fonctionnel | 8 | Moyenne | Analyser les besoins et rédiger les spécifications. | GitHub (.md) |
+| **01_Gestion_Projet** | Réalisez un cahier des charges fonctionnel | 8 | Moyenne | Analyser les besoins et rédiger les spécifications. | GitHub (.md) |
 | | Initiez-vous à la gestion de projet | 4 | Facile | Découvrir les cycles de vie d'un projet. | GitHub Projects |
 | | Réalisez un benchmark digital | 20 | Moyenne | Comparer les solutions du marché. | Navigateur |
 | | Initiez-vous à la gestion de projet agile | 6 | Facile | Maîtriser la méthode Scrum et les sprints. | GitHub Issues |
-| **02_Logique** | Découvrez le fonctionnement des algorithmes | 6 | Facile | Logique de calcul (boucles, variables). | Repl.it |
+| **02_Algorithmes_Qualité** | Découvrez le fonctionnement des algorithmes | 6 | Facile | Logique de calcul (boucles, variables). | Repl.it |
 | | Initiez-vous au test et à la qualité logiciel | 6 | Facile | Détecter les bugs et valider le code. | GitHub Actions |
 | | Devenez développeur agile | 4 | Facile | Scrum, Sprint, TDD, KISS et refactoring. | GitHub |
 | **03_Prog.** | Apprenez à programmer en C | 20 | Difficile | Bases du C et gestion de la mémoire. | Codespaces |
