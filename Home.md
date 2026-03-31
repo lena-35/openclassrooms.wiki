@@ -7,7 +7,7 @@
 | **02_Algorithmes_Qualité** | Découvrez le fonctionnement des algorithmes | 6 | Facile | Logique de calcul (boucles, variables). | Repl.it |
 | | Initiez-vous au test et à la qualité logiciel | 6 | Facile | Détecter les bugs et valider le code. | GitHub Actions |
 | | Devenez développeur agile | 4 | Facile | Scrum, Sprint, TDD, KISS et refactoring. | GitHub (Actions & PR) |
-| **03_Prog.** | Apprenez à programmer en C | 20 | Difficile | Bases du C et gestion de la mémoire. | Codespaces |
+| **[03_Prog](https://github.com/lena-35/openclassrooms/tree/main/03_Prog)** | Apprenez à programmer en C | 20 | Difficile | Bases du C et gestion de la mémoire. | Codespaces |
 | | Apprenez à programmer en C++ | 20 | Difficile | Programmation orientée objet performance. | Codespaces |
 | | Gérez du code avec Git et GitHub | 6 | Moyenne | Sauvegarder et versionner son code. | GitHub.com |
 | **04_Langage** | Bases du langage Python | 6 | Facile | Syntaxe Python et automatisation simple. | Google Colab |
