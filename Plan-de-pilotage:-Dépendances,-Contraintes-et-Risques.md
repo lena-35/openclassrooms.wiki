@@ -10,12 +10,16 @@
 ## 1. Registre des dépendances
 *Éléments externes indispensables à la progression du projet.*
 
-| ID | Libellé de la Dépendance | Responsable | Échéance | Impact si blocage |
-| :--- | :--- | :--- | :--- | :--- |
-| **DEP-01** | Accès aux bases de données sources | DSI / IT Client | Semaine 2 | Arrêt de la phase d'ingestion (ETL). |
-| **DEP-02** | Validation du Cahier des Charges | Mentor / Client | [Date] | Report de toutes les phases de dev. |
-| **DEP-03** | Dictionnaire de données métier | Expert Métier | [Date] | Risque d'erreurs de mapping SQL. |
-| **DEP-04** | Création de l'environnement Cloud | Admin Sys | Semaine 3 | Impossibilité de déployer la solution. |
+## 1. REGISTRE DES DÉPENDANCES
+*Éléments indispensables (internes ou externes) à la progression du projet.*
+
+| ID | Tâche Antécédente (La Source) | Tâche Bloquée (La Conséquence) | Responsable | Échéance | Impact |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **DEP-01** | Accès aux bases de données sources | Phase d'ingestion (ETL) | DSI / IT Client | Semaine 2 | **Arrêt total** du flux de données. |
+| **DEP-02** | Validation du Cahier des Charges | Début des phases de développement | Mentor / Client | [Date] | **Report global** du planning. |
+| **DEP-03** | Réception du dictionnaire de données | Modélisation du schéma SQL | Expert Métier | [Date] | **Risque d'erreurs** de mapping. |
+| **DEP-04** | Configuration de l'environnement Cloud | Déploiement et mise en production | Admin Sys | Semaine 3 | **Livraison impossible**. |
+| **DEP-05** | Nettoyage des données (Cleaning) | Analyse exploratoire (EDA) | Data Architect | [Date] | **Qualité biaisée** des résultats. |
 
 ---
 
