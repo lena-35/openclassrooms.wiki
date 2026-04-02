@@ -1,4 +1,4 @@
-# 📑 PLAN DE PILOTAGE : DÉPENDANCES, CONTRAINTES & RISQUES
+# 📑 Plan de pilotage: Dépendances, Contraintes et Risques
 
 **Projet :** [Nom du Projet]  
 **Responsable :** [Ton Nom]  
@@ -7,7 +7,7 @@
 
 ---
 
-## 1. REGISTRE DES DÉPENDANCES
+## 1. Registre des dépendances
 *Éléments externes indispensables à la progression du projet.*
 
 | ID | Libellé de la Dépendance | Responsable | Échéance | Impact si blocage |
@@ -19,7 +19,7 @@
 
 ---
 
-## 2. REGISTRE DES CONTRAINTES
+## 2. Registre des contraintes
 *Limites techniques, légales ou organisationnelles imposées.*
 
 | Catégorie | Description de la Contrainte | Source / Justification |
@@ -32,7 +32,7 @@
 
 ---
 
-## 3. ANALYSE DES RISQUES (AMDEC)
+## 3. Analyse des risques (AMDEC)
 *Anticipation des menaces. Criticité (C) = Gravité (G) x Probabilité (P) sur 5.*
 
 | ID | Risque Identifié | G | P | C | Plan de Mitigation (Action) |
@@ -45,7 +45,7 @@
 
 ---
 
-## 4. GOUVERNANCE ET ESCALADE
+## 4. Gouvernance et escalade
 * **Suivi hebdomadaire :** Mise à jour du registre lors du Comité de Suivi (COSU).
 * **Alerte critique :** Tout risque ou retard de dépendance avec une criticité $\ge 12$ est immédiatement remonté au **Chef de Projet**.
 * **Validation :** Les risques sont clos uniquement après vérification de l'efficacité de l'action corrective.
