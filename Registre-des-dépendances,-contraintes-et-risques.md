@@ -1,4 +1,4 @@
-# 📑 Plan de pilotage : dépendances, contraintes et risques
+# 📑 Registres des dépendances, contraintes et risques
 
 **Projet :** [nom du projet]  
 **Responsable :** [ton nom]  
