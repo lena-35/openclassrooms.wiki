@@ -7,49 +7,45 @@
 
 ---
 
-## 1. Registre des dépendances
-*Éléments externes indispensables à la progression du projet.*
-
 ## 1. REGISTRE DES DÉPENDANCES
 *Éléments indispensables (internes ou externes) à la progression du projet.*
 
 | ID | Tâche Antécédente (La Source) | Tâche Bloquée (La Conséquence) | Responsable | Échéance | Impact |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **DEP-01** | Accès aux bases de données sources | Phase d'ingestion (ETL) | DSI / IT Client | Semaine 2 | **Arrêt total** du flux de données. |
-| **DEP-02** | Validation du Cahier des Charges | Début des phases de développement | Mentor / Client | [Date] | **Report global** du planning. |
-| **DEP-03** | Réception du dictionnaire de données | Modélisation du schéma SQL | Expert Métier | [Date] | **Risque d'erreurs** de mapping. |
-| **DEP-04** | Configuration de l'environnement Cloud | Déploiement et mise en production | Admin Sys | Semaine 3 | **Livraison impossible**. |
-| **DEP-05** | Nettoyage des données (Cleaning) | Analyse exploratoire (EDA) | Data Architect | [Date] | **Qualité biaisée** des résultats. |
+| **DEP-01** | Accès aux bases de données sources | Phase d'ingestion (ETL) | DSI / IT Client | Semaine 2 | **Arrêt total** du flux. |
+| **DEP-02** | Validation du Cahier des Charges | Début des développements | Mentor / Client | [Date] | **Report global** planning. |
+| **DEP-03** | Réception du dictionnaire de données | Modélisation du schéma SQL | Expert Métier | [Date] | **Risque d'erreurs** mapping. |
+| **DEP-04** | Configuration de l'env. Cloud | Déploiement et mise en prod | Admin Sys | Semaine 3 | **Livraison impossible**. |
+| **DEP-05** | Nettoyage des données (Cleaning) | Analyse exploratoire (EDA) | Data Architect | [Date] | **Qualité biaisée**. |
 
 ---
 
-## 2. Registre des contraintes
-*Limites techniques, légales ou organisationnelles imposées.*
+## 2. REGISTRE DES CONTRAINTES
+*Limites non négociables qui impactent les choix techniques et l'organisation.*
 
-| Catégorie | Description de la Contrainte | Source / Justification |
-| :--- | :--- | :--- |
-| **Technique** | Langage : Python 3.12 | Standard imposé par l'infrastructure. |
-| **Légale** | Conformité RGPD | Manipulation de données personnelles. |
-| **Temporelle** | Livraison finale au [Date] | Fin de session / Budget temps. |
-| **Ressources** | Documentation sur Wiki GitHub | Centralisation de la connaissance. |
-| **Sécurité** | Anonymisation des données sensibles | Sécurité des données clients. |
+| ID | Nature de la Contrainte | Tâche Impactée | Source / Justification | Impact sur le Projet |
+| :--- | :--- | :--- | :--- | :--- |
+| **CON-01** | Langage : Python 3.12 | Développement ETL | Standardisation IT Client | Bibliothèques limitées. |
+| **CON-02** | Conformité RGPD | Stockage & Traitement | Règlementation légale | Anonymisation obligatoire. |
+| **CON-03** | Hébergement GitHub | Versioning & Wiki | Méthodologie imposée | Traçabilité centralisée. |
+| **CON-04** | Délai de 324 heures | Sprint planning | Budget temps académique | Priorisation (MoSCoW). |
 
 ---
 
-## 3. Analyse des risques (AMDEC)
+## 3. ANALYSE DES RISQUES (AMDEC)
 *Anticipation des menaces. Criticité (C) = Gravité (G) x Probabilité (P) sur 5.*
 
-| ID | Risque Identifié | G | P | C | Plan de Mitigation (Action) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| **RSQ-01** | Qualité des données insuffisante | 5 | 3 | **15** | Développement d'un script de Data Quality. |
-| **RSQ-02** | Retard de validation client | 3 | 4 | **12** | Relances automatiques J-2 et J-1. |
-| **RSQ-03** | Incompatibilité de librairies | 4 | 2 | **8** | Utilisation d'un environnement `venv`. |
-| **RSQ-04** | Perte de code (Crash machine) | 5 | 1 | **5** | Push quotidien sur le dépôt distant Git. |
-| **RSQ-05** | Glissement du périmètre (Scope) | 4 | 3 | **12** | Application stricte de la méthode MoSCoW. |
+| ID | Risque Identifié (Événement) | G | P | C | Tâche Impactée | Plan de Mitigation (Action) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **RSQ-01** | Données sources corrompues | 5 | 3 | **15** | Analyse (EDA) | Script de Data Quality Check. |
+| **RSQ-02** | Retard de validation client | 3 | 4 | **12** | Jalons de livraison | Relances J-2 et J-1 (Email). |
+| **RSQ-03** | Incompatibilité de librairie | 4 | 2 | **8** | Environnement dev | Utilisation de `requirements.txt`. |
+| **RSQ-04** | Perte accidentelle de code | 5 | 1 | **5** | Intégrité du projet | Push quotidien sur GitHub. |
+| **RSQ-05** | Indisponibilité du Mentor | 3 | 2 | **6** | Revue de sprint | Wiki à jour pour autonomie. |
 
 ---
 
-## 4. Gouvernance et escalade
-* **Suivi hebdomadaire :** Mise à jour du registre lors du Comité de Suivi (COSU).
-* **Alerte critique :** Tout risque ou retard de dépendance avec une criticité $\ge 12$ est immédiatement remonté au **Chef de Projet**.
+## 4. GOUVERNANCE ET ESCALADE
+* **Suivi hebdomadaire :** Mise à jour lors du Comité de Suivi (COSU).
+* **Alerte critique :** Tout élément avec une criticité $\ge 12$ est remonté au **Chef de Projet**.
 * **Validation :** Les risques sont clos uniquement après vérification de l'efficacité de l'action corrective.
