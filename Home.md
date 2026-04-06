@@ -6,7 +6,7 @@
 | | [Initiez-vous à la gestion de projet](https://github.com/lena-35/openclassrooms/tree/main/03_Initiation_Gestion_Projet) | 4 | Facile | Découvrir les cycles de vie d'un projet. | GitHub Projects |
 | | Réalisez un benchmark digital | 20 | Moyenne | Comparer les solutions du marché. | Navigateur |
 | | Initiez-vous à la gestion de projet agile | 6 | Facile | Maîtriser la méthode Scrum et les sprints. | GitHub Issues |
-| **[02_Algorithmes_Qualité](https://github.com/lena-35/openclassrooms/tree/main/02_Algorithmes_Qualite)** | Découvrez le fonctionnement des algorithmes | 6 | Facile | Logique de calcul (boucles, variables). | Repl.it |
+| **[02_Algorithmes_Qualité](https://github.com/lena-35/openclassrooms/tree/main/01_Gestion_Projet/02_Algorithmes_Qualite)** | Découvrez le fonctionnement des algorithmes | 6 | Facile | Logique de calcul (boucles, variables). | Repl.it |
 | | Initiez-vous au test et à la qualité logiciel | 6 | Facile | Détecter les bugs et valider le code. | GitHub Actions |
 | | Devenez développeur agile | 4 | Facile | Scrum, Sprint, TDD, KISS et refactoring. | GitHub (Actions & PR) |
 | **[03_Prog](https://github.com/lena-35/openclassrooms/tree/main/03_Prog)** | Apprenez à programmer en C | 20 | Difficile | Bases du C et gestion de la mémoire. | Codespaces |
