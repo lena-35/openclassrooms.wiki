@@ -1,4 +1,4 @@
-**[FORMATION OPENCLASSROOMS](https://github.com/lena-35/openclassrooms/tree/main)**
+**[FORMATION OPENCLASSROOMS](https://github.com/lena-35/openclassrooms/blob/main/README.md)**
 | Dossier | Titre Exact du Cours | Durée | Difficulté | Explications | Outils Web |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[01_Gestion_Projet](https://github.com/lena-35/openclassrooms/tree/main/01_Gestion_Projet)** | [Réalisez un cahier des charges fonctionnel](https://github.com/lena-35/openclassrooms/tree/main/01_Gestion_Projet/01_Cahier_des_Charges) | 8 | Moyenne | Analyser les besoins et rédiger les spécifications. | GitHub (.md) |
