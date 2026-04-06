@@ -2,6 +2,7 @@
 | Dossier | Titre Exact du Cours | Durée | Difficulté | Explications | Outils Web |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | **[01_Gestion_Projet](https://github.com/lena-35/openclassrooms/tree/main/01_Gestion_Projet)** | [Réalisez un cahier des charges fonctionnel](https://github.com/lena-35/openclassrooms/tree/main/01_Gestion_Projet/01_Cahier_des_Charges) | 8 | Moyenne | Analyser les besoins et rédiger les spécifications. | GitHub (.md) |
+| | [Rédigez les spécifications techniques d'une application](https://github.com/lena-35/openclassrooms/tree/main/01_Gestion_Projet/02_Specs_Techniques) | 4 | Moyenne | Transformez un besoin flou en spécifications claires. | GitHub (.md) |
 | | [Initiez-vous à la gestion de projet](https://github.com/lena-35/openclassrooms/tree/feat/01-gestion/01_Gestion_Projet/02_Initiation_Gestion_Projet) | 4 | Facile | Découvrir les cycles de vie d'un projet. | GitHub Projects |
 | | Réalisez un benchmark digital | 20 | Moyenne | Comparer les solutions du marché. | Navigateur |
 | | Initiez-vous à la gestion de projet agile | 6 | Facile | Maîtriser la méthode Scrum et les sprints. | GitHub Issues |
