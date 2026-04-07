@@ -26,15 +26,17 @@
 | | Modélisez vos bases de données | 8 | Moyenne | Concevoir le schéma de stockage. | dbdiagram.io |
 | | Bases de données (SQL) | 20 | Difficile | Requêtes pour extraire des données. | SQLite Online |
 | | Adoptez les API REST | 4 | Moyenne | Faire communiquer deux logiciels. | Hopscotch |
-| **09_Infra** | Réseau TCP/IP | 10 | Moyenne | Adressage IP et routage. | Simulator.io |
+| **09_Automatisme** |  |  | |  |  |
 | | Initiez-vous à Linux | 8 | Moyenne | Commandes de base du terminal Bash. | Webminal |
-| **10_DevOps** | Conteneurs avec Docker | 10 | Difficile | Isoler les apps dans des paquets. | Play with Docker |
+| **10_Infra** | Réseau TCP/IP | 10 | Moyenne | Adressage IP et routage. | Simulator.io |
+| | Initiez-vous à Linux | 8 | Moyenne | Commandes de base du terminal Bash. | Webminal |
+| **11_DevOps** | Conteneurs avec Docker | 10 | Difficile | Isoler les apps dans des paquets. | Play with Docker |
 | | Démarche DevOps | 10 | Difficile | Automatiser la mise en production. | GitHub Actions |
-| **11_Cyber** | Découvrez la cybersécurité | 4 | Facile | Panorama des menaces et bonnes pratiques. | TryHackMe |
+| **12_Cyber** | Découvrez la cybersécurité | 4 | Facile | Panorama des menaces et bonnes pratiques. | TryHackMe |
 | | Sécurisez votre réseau (VPN/Firewall) | 6 | Moyenne | Sécuriser les flux de données. | Cloudflare |
 | | Sécurisez vos applications (OWASP) | 10 | Difficile | Sécuriser ses sites contre les attaques. | Snyk.io |
-| **12_Indus** | Fondamentaux du BIM | 6 | Facile | Gestion numérique du bâtiment. | Autodesk Viewer |
+| **13_Indus** | Fondamentaux du BIM | 6 | Facile | Gestion numérique du bâtiment. | Autodesk Viewer |
 | | Dessin technique AutoCAD | 15 | Moyenne | Réaliser des plans 2D techniques. | AutoCAD Web |
-| **13_Bureautique** | Fondamentaux d'Excel | 6 | Facile | Calculs et listes simples. | Excel Online |
+| **14_Bureautique** | Fondamentaux d'Excel | 6 | Facile | Calculs et listes simples. | Excel Online |
 | | Perfectionnez-vous sur Excel | 12 | Moyenne | Tableaux croisés et macros. | Google Sheets |
 | | **TOTAL** | **324h** | | | |
